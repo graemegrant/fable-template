@@ -7,6 +7,15 @@ into a revenue-generating site.
 
 ## Unreleased
 
+- **Install safeguards.** Claude Code asks before any package install, `npx`
+  or `git clone` (`.claude/settings.json`, now tracked), packages can't run
+  install scripts (`.npmrc`), Dependabot waits 7 days before proposing a new
+  release (security fixes excepted), and AGENTS.md has rules for adding
+  packages. Lockfile security fixes, including Next.js 15.5.31. The audit
+  allowlist covers the new advisories that need the Sanity or Next.js major
+  upgrade. Client repos: worth pulling in soon; keep every client repo
+  private, as its Sanity backups are stored on its Actions runs.
+
 - **"Website by Codero" footer credit.** Every look's footer small print
   links to codero.co.uk ("Website by Codero", in each site language, opens
   in a new tab), driven by `coderoCredit` in `hotel.config.ts` (default

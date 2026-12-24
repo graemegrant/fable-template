@@ -17,7 +17,9 @@ Start-to-launch checklist for a new client build. Works alongside
       to them now; they take weeks, so they shouldn't wait for launch
 
 ## 1. Repo setup
-- [ ] Create repo from `fable-template` via "Use this template"
+- [ ] Create repo from `fable-template` via "Use this template", set to
+      **private**: its Sanity backups are stored on its Actions runs, and on a
+      public repo any GitHub user can download them
 - [ ] Add `template-upstream` remote and commit `.template-base` (GIT-WORKFLOW.md §1).
       Without it, later template updates can't be pulled cleanly
 - [ ] Confirm Node version matches `.nvmrc` locally and in Vercel project settings
