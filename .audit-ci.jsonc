@@ -43,13 +43,41 @@
     // (breaking), same as the entries above.
     "GHSA-mrhx-c7xc-m3w5", // zod, high
 
-    // picomatch — ReDoS through single-branch repeated extglobs. Every
-    // copy is build or dev tooling (tailwindcss content globbing, Sanity's
-    // vite/chokidar/tinyglobby, next-intl's @parcel/watcher) matching globs
-    // we write in config, never request or visitor input, and none is in
-    // the site's runtime bundle. No patched release exists yet (all
-    // versions up to 4.0.7, the latest, are affected): remove this entry
-    // once one ships and `npm update picomatch` clears it.
-    "GHSA-fc5q-39xc-vjpf" // picomatch, high
+    // decompress: Sanity's own deploy tooling (@sanity/cli), which we never run: Vercel deploys.
+    // Fix needs a planned major upgrade.
+    "GHSA-m5fg-qjq5-56fv", // decompress, high
+
+    // domutils: css-select in Sanity Studio's tooling, and html-to-text in Resend, which only runs for React email templates (we send plain html/text).
+    // Fix needs a planned major upgrade.
+    "GHSA-42h4-gpjh-8xhf", // domutils, high
+    "GHSA-67qx-9g9r-35qr", // domutils, high
+
+    // parse5: jsdom inside Sanity Studio's command line tooling, on our own schema files, not visitor input.
+    // Fix needs a planned major upgrade.
+    "GHSA-wp8c-jm64-5g84", // parse5, high
+
+    // tar: only @sanity/export (`sanity dataset export`), which writes archives of our own content and never opens one from outside.
+    // Fix needs a planned major upgrade.
+    "GHSA-25mm-r35j-6hgm", // tar, high
+    "GHSA-mhqm-9wj8-w7r4", // tar, high
+    "GHSA-jmj2-9c5q-vw73", // tar, high
+    "GHSA-hqgx-p3r3-2cfg", // tar, high
+    "GHSA-gvrf-jx37-rjv5", // tar, high
+    "GHSA-6wwr-g865-f46r", // tar, high
+    "GHSA-4pf9-5fpx-xmr6", // tar, high
+    "GHSA-3wwj-8j6r-q339", // tar, high
+    "GHSA-98v3-7xjr-fg83", // tar, high
+    "GHSA-wpwg-r92p-fjjh", // tar, high
+    "GHSA-rgjp-p5j7-w36x", // tar, high
+    "GHSA-qv2w-fc3h-pm27", // tar, high
+    "GHSA-mpg7-vg3p-wc3m", // tar, high
+    "GHSA-ffhw-4r4q-5cwv", // tar, high
+    "GHSA-7c32-79xj-j3jp", // tar, high
+    "GHSA-72fp-85cc-g945", // tar, high
+    "GHSA-xm6h-2993-3ch9", // tar, high
+    "GHSA-9hmx-4f52-v64x", // tar, high
+    "GHSA-5qxq-cgm8-6j7r", // tar, high
+    "GHSA-343g-5v7x-x325", // tar, high
+    "GHSA-9239-v992-p74f" // tar, high
   ]
 }

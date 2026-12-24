@@ -6,6 +6,10 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 10
+    # Wait a week before proposing a new release, so a hijacked one has time
+    # to be caught. Security fixes don't wait.
+    cooldown:
+      default-days: 7
     groups:
       # Bundle minor/patch bumps into one PR instead of ten separate
       # ones — manageable for a solo operator across many client repos.

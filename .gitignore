@@ -11,6 +11,7 @@ install.log
 build.log
 .claude/*
 !.claude/skills/
+!.claude/settings.json
 scratchpad/
 
 # SEO reports (scripts/seo-check.mjs, Lighthouse CI) — kept as CI artifacts
