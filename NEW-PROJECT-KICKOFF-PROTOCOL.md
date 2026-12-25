@@ -57,6 +57,16 @@ If the baseline can't be run (for example the site is down, or there's
 no URL yet), stop and say so. Don't start the design on the assumption
 that it'll be done later.
 
+---
+
+## Step 0c — HARD GATE: design direction chosen
+
+**No tokens are set until the client brief's §7a is complete**
+(DESIGN-PROCESS.md §2 and §3). If it isn't, prepare three directions from
+the hotel's own material, then stop for Graeme to choose.
+
+---
+
 **Standing rule on what belongs where, going forward:**
 - **`fable-template` main** = shared infrastructure only: components, the build/CI system, universal token *naming structure*, the shared demo/fallback dataset. Nothing client-specific ever merges here.
 - **A client's own repo** = that client's actual identity, real colour values, real content. Nothing here gets pushed back upstream except via a deliberate, separate "backport this improvement to the template" step — not as a side effect of client work.

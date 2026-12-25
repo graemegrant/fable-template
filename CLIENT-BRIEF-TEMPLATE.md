@@ -78,6 +78,15 @@ Only real, checkable facts — each section on the site hides itself if left emp
 
 *Note: the style direction picks the site's **look** (`look` in `hotel.config.ts`, AGENTS.md §3a). Each look has its own fonts, components and layouts; per client, only that look's colour tokens are tuned (role-based: `primary`, `primarydeep`, `accent`, `accentfill`, `onaccent`, `accentondark`, `canvas`, `canvasalt`, `ink`, each tuned to clear WCAG AA for its own pairing). Coastal and Urban are being added; until they ship, every build uses Heritage.*
 
+## 7a. Design direction (required before any tokens are set; DESIGN-PROCESS.md)
+
+- **Colours from the property** (3 to 5, each with its source):
+- **Facts only this hotel can claim** (at least 3):
+- **Reference from outside web design:**
+- **Lead photo:**
+- **Chosen direction** (one of three: look, palette, headline, why):
+- **Defaults used on purpose, and why** (DESIGN-PROCESS.md §4), or none:
+
 ## 8. Page requirements
 
 Confirm/adjust against the default set:

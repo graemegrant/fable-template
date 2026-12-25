@@ -23,6 +23,11 @@ Start-to-launch checklist for a new client build. Works alongside
 - [ ] Confirm Node version matches `.nvmrc` locally and in Vercel project settings
 - [ ] `npm install`, `npm run build` passes clean on the untouched template
 
+## 1a. Design direction: before any tokens are set (DESIGN-PROCESS.md)
+- [ ] Colours, facts, reference and lead photo collected from the property
+- [ ] Three directions shown, one chosen and recorded in `CLIENT-BRIEF.md` §7a
+- [ ] Before launch: DESIGN-PROCESS.md §5 checks passed
+
 ## 2. Client identity
 - [ ] Rewrite `hotel.config.ts` fully — no leftover demo values
 - [ ] **NAP is real**: `location.street` / `locality` / `region` / `postalCode`

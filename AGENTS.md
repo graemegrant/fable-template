@@ -124,6 +124,13 @@ only that look's code is built and shipped.
   to one look must not change another.
 - New looks need Graeme's sign-off, like a stack change (§1).
 
+## 3b. Distinctive design (`DESIGN-PROCESS.md`)
+
+In a client repo, don't set tokens or start design work until
+`CLIENT-BRIEF.md` §7a records the chosen design direction. If it's missing,
+say so and follow `DESIGN-PROCESS.md`. Never ship a look's demo tokens
+unchanged, and avoid the defaults listed in its §4.
+
 
 ## 4. Client identity: `hotel.config.ts` is the singleton
 
