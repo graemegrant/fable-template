@@ -7,6 +7,12 @@ into a revenue-generating site.
 
 ## Unreleased
 
+- **Distinctive design process.** New `DESIGN-PROCESS.md`: collect colours,
+  facts and a reference from the property, compare three directions before
+  setting tokens, avoid common AI-design defaults, and check the site can't
+  be mistaken for another hotel before launch. Adds AGENTS.md §3b, brief
+  §7a, checklist §1a and kickoff Step 0c. Docs only; no visible change.
+
 - **"Website by Codero" footer credit.** Every look's footer small print
   links to codero.co.uk ("Website by Codero", in each site language, opens
   in a new tab), driven by `coderoCredit` in `hotel.config.ts` (default
